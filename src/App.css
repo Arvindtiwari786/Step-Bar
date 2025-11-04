@@ -1,0 +1,97 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+}
+
+.container {
+  max-width: 500px;
+  margin: 50px auto;
+  padding: 40px;
+  border-radius: 40px;
+  background: #33da54; 
+  text-align: center;
+}
+
+h2 {
+  margin-bottom: 20px;
+  color: rgb(75, 9, 180);
+}
+
+.buttons {
+  margin-top: 40px;
+}
+
+button {
+  background: #3f51b5;
+  border: none;
+  color: white;
+  padding: 8px 16px;
+  margin: 0 5px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+
+.progressbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+}
+
+.step {
+  display: flex;
+  align-items: center;
+  position: relative;
+  flex: 1;
+}
+
+.circle {
+  width: 35px;
+  height: 35px;
+  border: 2px solid #e14e10;
+  border-radius: 50%;
+  background: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+}
+
+.circle.active {
+  background: #5306d8;
+  color: white;
+}
+
+.label {
+  margin-top: 8px;
+  font-size: 14px;
+  position: absolute;
+  top: 40px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.line {
+  flex: 1;
+  height: 3px;
+  background: #ccc;
+  margin: 0 5px;
+}
+
+.line.active {
+  background: #bf076c;
+}
+.container{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    color: #204b04;
+
+}
